@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10172a,50:312e81,100:6d5bd0&height=190&section=header&text=northling&fontSize=58&fontColor=eeeaff&fontAlignY=38&desc=building%20stuff%20and%20breaking%20it%20again&descAlignY=60&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ae86fe,50:8686fe,100:86aefe&height=190&section=header&text=northling&fontFamily=Epilogue&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=building%20stuff%20and%20breaking%20it%20again&descAlignY=60&descSize=16&descColor=f4f0ff" width="100%" />
 
   <p>
     <a href="./README.md"><img src="https://img.shields.io/badge/🇬🇧_english-312e81?style=for-the-badge" alt="English" /></a>
@@ -80,6 +80,6 @@ mostly learning by building things, breaking them, and trying to figure out why 
   <i>“live forever”</i><br/>
   <sub>made with questionable decisions and a very good soundtrack.</sub>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d5bd0,50:312e81,100:10172a&height=100&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:86aefe,50:8686fe,100:ae86fe&height=100&section=footer" width="100%" />
 
 </div>
