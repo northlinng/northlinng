@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ae86fe,50:8686fe,100:86aefe&height=190&section=header&text=northling&fontFamily=Epilogue&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=building%20stuff%20and%20breaking%20it%20again&descAlignY=60&descSize=16&descColor=f4f0ff" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ae86fe,50:8686fe,100:86aefe&height=190&section=header&text=northling&fontFamily=Roboto&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=building%20stuff%20and%20breaking%20it%20again&descAlignY=60&descSize=16&descColor=f4f0ff" width="100%" />
 
   <p>
     <a href="./README.md"><img src="https://img.shields.io/badge/🇬🇧_english-312e81?style=for-the-badge" alt="English" /></a>
@@ -69,7 +69,16 @@ mostly learning by building things, breaking them, and trying to figure out why 
 
 <div align="center">
 
-  <img src="./github-metrics.svg" alt="github metrics" width="100%" />
+  <img align="center" width="49%" src="./metrics-header.svg" alt="github profile" />
+  <br/>
+  <img align="center" width="49%" src="./metrics-repositories.svg" alt="repositories" />
+  <img align="center" width="49%" src="./metrics-activity.svg" alt="activity and community" />
+  <br/>
+  <img align="center" width="49%" src="./metrics-calendar.svg" alt="contribution calendar" />
+  <img align="center" width="49%" src="./metrics-languages.svg" alt="programming languages" />
+  <br/>
+  <img align="center" width="49%" src="./metrics-habits.svg" alt="coding habits" />
+  <img align="center" width="49%" src="./metrics-achievements.svg" alt="github achievements" />
 
 </div>
 
