@@ -4,8 +4,6 @@ on:
   # update once a day
   schedule:
     - cron: "17 0 * * *"
-
-  # allow manual runs from the Actions tab
   workflow_dispatch:
 
 permissions:
@@ -16,35 +14,97 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  github-metrics:
-    name: generate github metrics
+  header:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
-
     steps:
-      - name: generate metrics
-        uses: lowlighter/metrics@latest
+      - uses: lowlighter/metrics@latest
         with:
+          filename: metrics-header.svg
           token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: northlinng
-          filename: github-metrics.svg
+          template: classic
+          base: header
 
-          # main sections
-          base: header, activity, community, repositories, metadata
+  repositories:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          filename: metrics-repositories.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          user: northlinng
+          template: classic
+          base: repositories
 
-          # contribution calendar
+  activity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          filename: metrics-activity.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          user: northlinng
+          template: classic
+          base: activity, community
+
+  calendar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          filename: metrics-calendar.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          user: northlinng
+          template: classic
+          base: ""
           plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
+          plugin_isocalendar_duration: half-year
 
-          # coding habits
+  habits:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          filename: metrics-habits.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          user: northlinng
+          template: classic
+          base: ""
           plugin_habits: yes
           plugin_habits_from: 59
-          plugin_habits_facts: yes
           plugin_habits_charts: yes
+          plugin_habits_trim: yes
 
-          # most used languages
+  languages:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          filename: metrics-languages.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          user: northlinng
+          template: classic
+          base: ""
+          plugin_followup: yes
           plugin_languages: yes
 
-          # github achievements
+  achievements:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          filename: metrics-achievements.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          user: northlinng
+          template: classic
+          base: achievements
           plugin_achievements: yes
           plugin_achievements_threshold: C
+          plugin_achievements_display: compact
