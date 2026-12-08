@@ -4,6 +4,11 @@
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10172a,50:312e81,100:6d5bd0&height=190&section=header&text=northling&fontSize=58&fontColor=eeeaff&fontAlignY=38&desc=building%20stuff%20and%20breaking%20it%20again&descAlignY=60&descSize=16" width="100%" />
 
+  <p>
+    <a href="./README.md"><img src="https://img.shields.io/badge/🇬🇧_english-312e81?style=for-the-badge" alt="English" /></a>
+    <a href="./README.ru.md"><img src="https://img.shields.io/badge/🇷🇺_русский-24243e?style=for-the-badge" alt="Русский" /></a>
+  </p>
+
   <h3>webdev student · beginner full-stack developer · professional overthinker</h3>
 
   <p>
@@ -39,7 +44,7 @@ i'm still learning. things break. we move.
 
 <div align="center">
 
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,rust,python,git,github,vscode&theme=dark" alt="tools and technologies" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,rust,python,git,github,vscode&theme=dark" alt="tools and technologies" />
 
 </div>
 
@@ -47,7 +52,7 @@ mostly learning by building things, breaking them, and trying to figure out why 
 
 ### a few things i like
 
-- **music:** oasis, the prodigy, blink-182, slowdive, blur, the smiths and a lot more britpop
+- **music:** oasis, the prodigy, slowdive (especially slowdive), blink-182, blur, the smiths, tears for fears, the verve, radiohead, the cure, depeche mode and a lot more
 - **building:** web interfaces, personal tools, little experiments and questionable side projects
 - **the vibe:** dark blue, violet, old internet energy and interfaces with a bit of personality
 
@@ -57,6 +62,14 @@ mostly learning by building things, breaking them, and trying to figure out why 
 
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=northlinng&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&icon_color=818cf8&ring_color=8b5cf6" alt="github stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=northlinng&layout=compact&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" alt="most used languages" />
+
+</div>
+
+### more stats, because why not
+
+<div align="center">
+
+  <img src="./github-metrics.svg" alt="github metrics" width="100%" />
 
 </div>
 
