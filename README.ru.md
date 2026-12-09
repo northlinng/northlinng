@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ae86fe,50:8686fe,100:86aefe&height=190&section=header&text=northling&fontFamily=Epilogue&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=building%20stuff%20and%20breaking%20it%20again&descAlignY=60&descSize=16&descColor=f4f0ff" width="100%" />
+  <img src="https://i.ibb.co/5hD6yHfq/2026-12-09-003317724.png" width="100%" alt="Northling profile artwork" />
 
   <p>
     <a href="./README.md"><img src="https://img.shields.io/badge/🇬🇧_english-312e81?style=for-the-badge" alt="English" /></a>
@@ -60,16 +60,23 @@
 
 <div align="center">
 
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=northlinng&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&icon_color=818cf8&ring_color=8b5cf6" alt="статистика github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=northlinng&layout=compact&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" alt="часто используемые языки" />
+  <img width="49%" src="./metrics-repositories.svg" alt="статистика github" />
+  <img width="49%" src="./metrics-languages.svg" alt="часто используемые языки" />
 
 </div>
 
-### ещё немного статистики, почему бы и нет
+### ещё немного статистики
 
 <div align="center">
 
-  <img src="./github-metrics.svg" alt="статистика github" width="100%" />
+  <img align="center" width="49%" src="./metrics-header.svg" alt="профиль github" />
+  <br/>
+  <img align="center" width="49%" src="./metrics-activity.svg" alt="активность и сообщество" />
+  <br/>
+  <img align="center" width="49%" src="./metrics-calendar.svg" alt="календарь вкладов" />
+  <br/>
+  <img align="center" width="49%" src="./metrics-habits.svg" alt="привычки разработки" />
+  <img align="center" width="49%" src="./metrics-achievements.svg" alt="достижения github" />
 
 </div>
 
