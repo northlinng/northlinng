@@ -34,17 +34,18 @@
 
 ### чем сейчас занимаюсь
 
-| проект | что это такое |
-| --- | --- |
-| [**northling.space**](https://www.northling.space) | мой личный уголок интернета. музыка, проекты и всё остальное, что захочется туда положить. |
-| [**tuffos**](https://github.com/northlinng/tuffos) | небольшая терминальная desktop-среда. пока активно разрабатывается. |
-| **n.suite** | набор небольших инструментов и ботов для моей собственной экосистемы. |
+| проект | что это такое | на чём |
+| --- | --- | --- |
+| [**north.OS**](https://github.com/northlinng/north.OS) | рабочий стол на Arch Linux + Hyprland с единой QML-оболочкой. пять живых скинов. бета. | QML |
+| [**tuffos**](https://github.com/northlinng/tuffos) | целый рабочий стол в терминале: окна, док, приложения, мышь. работает по SSH. | Rust |
+| [**n.suite**](https://github.com/northlinng/n.suite) | набор для своего VPS: панель управления, файловый менеджер, почта, Telegram-боты. | Python |
+| [**northling.space**](https://www.northling.space) | мой уголок интернета. музыка, проекты и что захочется. | HTML/CSS/JS |
 
 ### чем пользуюсь
 
 <div align="center">
 
-  <img src="https://skillicons.dev/icons?i=html,css,js,rust,python,git,github,vscode&theme=dark" alt="инструменты и технологии" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,rust,python,qt,arch,linux,git,github,vscode&theme=dark" alt="инструменты и технологии" />
 
 </div>
 
@@ -65,7 +66,9 @@
 
 </div>
 
-### ещё немного статистики
+<details>
+<summary><b>ещё немного статистики</b></summary>
+<br/>
 
 <div align="center">
 
@@ -79,6 +82,8 @@
   <img align="center" width="49%" src="./metrics-achievements.svg" alt="достижения github" />
 
 </div>
+
+</details>
 
 ---
 

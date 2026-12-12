@@ -34,17 +34,18 @@ i'm still learning. things break. we move.
 
 ### currently messing with
 
-| project | what's the deal |
-| --- | --- |
-| [**northling.space**](https://www.northling.space) | my personal corner of the internet. music, projects and whatever else i feel like putting there. |
-| [**tuffos**](https://github.com/northlinng/tuffos) | a little terminal desktop environment. still very much a work in progress. |
-| **n.suite** | a collection of small tools and bots for my own little ecosystem. |
+| project | what's the deal | built with |
+| --- | --- | --- |
+| [**north.OS**](https://github.com/northlinng/north.OS) | Arch Linux + Hyprland desktop built around one QML shell. five living skins. beta. | QML |
+| [**tuffos**](https://github.com/northlinng/tuffos) | a whole desktop inside your terminal: windows, dock, apps, mouse. works over SSH. | Rust |
+| [**n.suite**](https://github.com/northlinng/n.suite) | self-hosted toolkit for a VPS: control panel, file manager, mail, Telegram bots. | Python |
+| [**northling.space**](https://www.northling.space) | my corner of the internet. music, projects and whatever else i feel like. | HTML/CSS/JS |
 
 ### stuff i use
 
 <div align="center">
 
-  <img src="https://skillicons.dev/icons?i=html,css,js,rust,python,git,github,vscode&theme=dark" alt="tools and technologies" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,rust,python,qt,arch,linux,git,github,vscode&theme=dark" alt="tools and technologies" />
 
 </div>
 
@@ -65,7 +66,9 @@ mostly learning by building things, breaking them, and trying to figure out why 
 
 </div>
 
-### more stats, because why not
+<details>
+<summary><b>more stats, because why not</b></summary>
+<br/>
 
 <div align="center">
 
@@ -79,6 +82,8 @@ mostly learning by building things, breaking them, and trying to figure out why 
   <img align="center" width="49%" src="./metrics-achievements.svg" alt="github achievements" />
 
 </div>
+
+</details>
 
 ---
 
