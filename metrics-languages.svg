@@ -73,9 +73,9 @@
                             <rect mask="url(#issues-bar)" x="0" y="0" width="0" height="8" fill="#56d364"/>
                             <rect mask="url(#issues-bar)" x="0" y="0" width="0" height="8" fill="#8B949E"/>
                             <rect mask="url(#issues-bar)" x="0" y="0" width="0" height="8" fill="#c9d1d9"/>
-                            <rect mask="url(#issues-bar)" x="0" y="0" width="17.83783783783784" height="8" fill="#da3633"/>
-                            <rect mask="url(#issues-bar)" x="17.83783783783784" y="0" width="0" height="8" fill="#ff7b72"/>
-                            <rect mask="url(#issues-bar)" x="17.83783783783784" y="0" width="202.16216216216216" height="8" fill="#8957e5"/>
+                            <rect mask="url(#issues-bar)" x="0" y="0" width="17.36842105263158" height="8" fill="#da3633"/>
+                            <rect mask="url(#issues-bar)" x="17.36842105263158" y="0" width="0" height="8" fill="#ff7b72"/>
+                            <rect mask="url(#issues-bar)" x="17.36842105263158" y="0" width="202.6315789473684" height="8" fill="#8957e5"/>
                             <rect mask="url(#issues-bar)" x="220" y="0" width="0" height="8" fill="#d2a8ff"/>
                         </svg>
                         <div class="followup legend field fill-width">
@@ -89,7 +89,7 @@
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                     <path fill="#8957e5" fill-rule="evenodd" d="M5 3.254V3.25v.005a.75.75 0 110-.005v.004zm.45 1.9a2.25 2.25 0 10-1.95.218v5.256a2.25 2.25 0 101.5 0V7.123A5.735 5.735 0 009.25 9h1.378a2.251 2.251 0 100-1.5H9.25a4.25 4.25 0 01-3.8-2.346zM12.75 9a.75.75 0 100-1.5.75.75 0 000 1.5zm-8.5 4.5a.75.75 0 100-1.5.75.75 0 000 1.5z"/>
                                 </svg>
-                                <span class="no-wrap">34 <small>merged</small></span>
+                                <span class="no-wrap">35 <small>merged</small></span>
                             </div>
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -123,14 +123,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="121.94429115424622" height="8" fill="#44a51c"/>
-                    <rect mask="url(#languages-bar)" x="121.94429115424622" y="0" width="104.8185227368962" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="226.76281389114243" y="0" width="53.735367784589734" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="280.49818167573216" y="0" width="52.7622192967499" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="333.26040097248205" y="0" width="45.602717644222864" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="378.86311861670487" y="0" width="38.393642618861584" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="417.25676123556644" y="0" width="24.19367522565085" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="441.4504364612173" y="0" width="18.549563538782657" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="120.07941882667" height="8" fill="#44a51c"/>
+                    <rect mask="url(#languages-bar)" x="120.07941882667" y="0" width="103.21555173580028" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="223.29497056247027" y="0" width="58.66754422512063" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="281.9625147875909" y="0" width="53.154070891122515" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="335.1165856787134" y="0" width="44.905323404672835" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="380.0219090833862" y="0" width="37.88851689046595" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="417.91042597385217" y="0" width="23.82368565907398" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="441.73411163292616" y="0" width="18.265888367073824" height="8" fill="#dea584"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -147,15 +147,15 @@
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                            <path fill="#e34c26" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                        </svg>
-                        HTML
-                    </div>
-                    <div class="field center no-wrap language">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                             <path fill="#f1e05a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
                         JavaScript
+                    </div>
+                    <div class="field center no-wrap language">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                            <path fill="#e34c26" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                        </svg>
+                        HTML
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
